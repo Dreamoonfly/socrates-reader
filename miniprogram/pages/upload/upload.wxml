@@ -1,0 +1,32 @@
+<!--pages/upload/upload.wxml-->
+<view class="container">
+  <view class="form">
+    <view class="file-picker" bindtap="chooseFile">
+      <view class="file-icon">📄</view>
+      <text class="file-hint" wx:if="{{!fileName}}">点击选择电子书（TXT/PDF/EPUB）</text>
+      <text class="file-name" wx:if="{{fileName}}">{{fileName}}</text>
+    </view>
+
+    <view class="input-group">
+      <text class="label">书名 *</text>
+      <input class="input" placeholder="输入书名" value="{{title}}" bindinput="onTitleInput" />
+    </view>
+
+    <view class="input-group">
+      <text class="label">作者（可选）</text>
+      <input class="input" placeholder="输入作者" value="{{author}}" bindinput="onAuthorInput" />
+    </view>
+
+    <button class="submit-btn {{uploading ? 'disabled' : ''}}" bindtap="upload" disabled="{{uploading}}">
+      {{uploading ? '上传中...' : '开始学习'}}
+    </button>
+  </view>
+
+  <view class="tips">
+    <text class="tips-title">💡 小提示</text>
+    <text class="tips-text">• 支持 TXT、PDF、EPUB 格式</text>
+    <text class="tips-text">• 文件大小不超过 50MB</text>
+    <text class="tips-text">• 上传后 AI 会自动解析书籍内容</text>
+    <text class="tips-text">• 每本书免费 5 轮对话</text>
+  </view>
+</view>

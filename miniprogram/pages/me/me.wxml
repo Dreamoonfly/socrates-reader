@@ -1,0 +1,27 @@
+<!--pages/me/me.wxml-->
+<view class="container">
+  <view class="profile">
+    <view class="avatar">👤</view>
+    <text class="nickname">未登录</text>
+  </view>
+
+  <view class="section">
+    <view class="section-title">📊 使用统计</view>
+    <view class="stat-card">
+      <text class="stat-label">使用说明</text>
+      <text class="stat-text">• 每本书免费 5 轮苏格拉底对话</text>
+      <text class="stat-text">• 注册解锁每本书 50 轮对话</text>
+      <text class="stat-text">• 支持 TXT、PDF、EPUB 格式</text>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">🏛️ 关于</view>
+    <view class="about-card">
+      <text class="about-text">
+        苏格拉底式读书，通过 AI 导师的提问式教学，帮你真正理解和掌握书中的内容。
+        不给答案，只问问题——这才是真正的学习。
+      </text>
+    </view>
+  </view>
+</view>
